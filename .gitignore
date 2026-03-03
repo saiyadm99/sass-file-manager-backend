@@ -17,11 +17,6 @@ coverage/
 # ================================
 # Environment Files
 # ================================
-.env
-.env.local
-.env.development
-.env.production
-.env.test
 
 # ================================
 # Logs
@@ -38,7 +33,6 @@ Thumbs.db
 # ================================
 # IDE / Editor
 # ================================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -68,3 +62,4 @@ uploads/
 tmp/
 temp/
 *.tmp
+config.bat
